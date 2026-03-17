@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="750" viewBox="0 0 500 750">
+  <rect width="500" height="750" fill="#d9d9d9" />
+  <rect x="30" y="30" width="440" height="690" fill="#efefef" stroke="#9a9a9a" stroke-width="4" />
+  <text x="250" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#333333">
+    Poster
+  </text>
+  <text x="250" y="390" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#333333">
+    Not Available
+  </text>
+</svg>
